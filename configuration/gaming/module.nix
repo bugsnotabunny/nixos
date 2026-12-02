@@ -18,6 +18,11 @@
       winetricks
     ];
 
+    hardware.xpadneo.enable = true;
+    boot.extraModprobeConfig = ''
+      options bluetooth disable_ertm=Y
+    '';
+
     services.tailscale.enable = true;
 
     programs.gamemode.enable = true;
