@@ -1,13 +1,6 @@
 { config, ... }:
-let
-in
 {
   nix = {
-    extraOptions = ''
-      extra-substituters = 
-      extra-trusted-public-keys = 
-    '';
-
     settings = {
       experimental-features = [
         "nix-command"
