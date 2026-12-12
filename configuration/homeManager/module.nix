@@ -17,7 +17,7 @@
 
       home = {
         enableNixpkgsReleaseCheck = true;
-        stateVersion = "26.05";
+        stateVersion = "26.11";
         sessionVariables = {
           GTK_THEME = defaultGtkTheme;
           ICON_THEME = "Tela";
@@ -26,6 +26,7 @@
         };
 
         pointerCursor = {
+          enable = true;
           package = pkgs.bibata-cursors;
           name = "Bibata-Modern-Ice";
           size = 28;

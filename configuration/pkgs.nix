@@ -44,14 +44,13 @@
         gparted
         imagemagick
         kitty
-        libreoffice-fresh
+        libreoffice-stable
         marksman
         nixd
         nixfmt
         onlyoffice-desktopeditors
         p7zip
         qbittorrent
-        quickemu
         smile
         swaybg
         swaylock-effects
