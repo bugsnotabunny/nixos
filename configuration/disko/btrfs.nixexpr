@@ -1,9 +1,9 @@
-{...}:{
+{ rootDevice ? throw "Set this to your disk device, e.g. /dev/sda", ... }: {
   disko.devices = {
     disk = {
       root = {
         type = "disk";
-        device = "/dev/disk/by-id/nvme-WD_PC_SN5000S_SDEQNSJ-512G-1002_260438806682";
+        device = rootDevice;
         content = {
           type = "gpt";
           partitions = {

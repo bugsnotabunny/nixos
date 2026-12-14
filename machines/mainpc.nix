@@ -1,4 +1,5 @@
 { inputs, pkgs, ... }: {
+  useZfs = true;
   rootDevice = "/dev/disk/by-id/nvme-DGST4512GG33T_D1N610K8X00987";
   storageDevices = [ "/dev/disk/by-id/ata-Samsung_SSD_860_EVO_250GB_S3Y9NB0K527527B" ];
 

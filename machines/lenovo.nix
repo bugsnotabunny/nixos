@@ -1,4 +1,5 @@
 { pkgs, ... }: {
+  useZfs = true;
   rootDevice = "/dev/disk/by-id/nvme-YMTC_YMSS2ED06B66MC_YMB6512JA25485096F";
   storageDevices = [ ];
 

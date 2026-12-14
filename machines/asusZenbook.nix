@@ -1,5 +1,7 @@
 { inputs, pkgs, ... }:
 {
+  useZfs = false;
+  rootDevice = "/dev/disk/by-id/nvme-WD_PC_SN5000S_SDEQNSJ-512G-1002_260438806682";
   cpuArch = "x86-64-v3";
   gpu.manufacturer = "intel";
   doGaming = false;
