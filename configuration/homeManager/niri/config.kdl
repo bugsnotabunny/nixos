@@ -17,7 +17,6 @@ input {
 
     touchpad {
         tap                 // Enables tap-to-click (1-finger left, 2-finger right, 3-finger middle)
-        natural-scroll      // Content follows finger movement (enabled by default in Niri)
         drag true               // Enables tap-and-drag
         accel-speed 0.2     // Adjust pointer sensitivity (-1.0 to 1.0)
         accel-profile "adaptive"
@@ -31,6 +30,10 @@ input {
 
     warp-mouse-to-focus
     focus-follows-mouse
+}
+
+recent-windows {
+    off
 }
 
 layout {
@@ -123,18 +126,21 @@ binds {
 
     Mod+Left  { focus-column-left; }
     Mod+Right { focus-column-right; }
-    Mod+Up    { focus-window-up; }
-    Mod+Down  { focus-window-down; }
+    Mod+Up    { focus-monitor-next; }
+    Mod+Down  { focus-monitor-previous; }
 
     Mod+Shift+Left  { move-column-left; }
     Mod+Shift+Right { move-column-right; }
-    Mod+Shift+Up    { move-window-up; }
-    Mod+Shift+Down  { move-window-down; }
+    Mod+Shift+Up        { move-column-to-monitor-next; }
+    Mod+Shift+Down      { move-column-to-monitor-previous; }
+    Mod+Shift+Ctrl+Up   { move-workspace-to-monitor-next; }
+    Mod+Shift+Ctrl+Down { move-workspace-to-monitor-previous; }
 
     Mod+Ctrl+Left  { set-column-width "-5%"; }
     Mod+Ctrl+Right { set-column-width "+5%"; }
     Mod+Ctrl+Up    { set-window-height "-5%"; }
     Mod+Ctrl+Down  { set-window-height "+5%"; }
+
 
     Mod+1 { focus-workspace 1; }
     Mod+2 { focus-workspace 2; }
