@@ -50,5 +50,19 @@
     "inline": {
       "enabled": true
     }
+  },
+
+  "agent_servers": {
+    "omp": {
+      "type": "custom",
+      "command": "omp",
+      "args": ["acp"],
+    },
+    
+    "qwen": {
+      "type": "custom",
+      "command": "qwen",
+      "args": ["--acp"],
+    }
   }
 }
