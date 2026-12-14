@@ -16,11 +16,6 @@ in
       };
       upstreams = [
         {
-          url = "https://cache.nixos.org";
-          priority = 10;
-          public_key = "cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY=";
-        }
-        {
           url = "https://cache.nixos-cuda.org";
           priority = 100;
           public_key = "cache.nixos-cuda.org:74DUi4Ye579gUqzH4ziL9IyiJBlDpMRn9MBN8oNan9M=";
@@ -50,13 +45,13 @@ in
     };
   };
 
-  # # Point Nix at the proxy. By default the module appends every configured
-  # # upstream public_key/public_keys, plus the fallback_cache public keys when
-  # # fallback is enabled, to nix.settings.trusted-public-keys; set
-  # # services.ncro.addUpstreamPublicKeys = false to manage those keys yourself.
-  # # NOTE: ncro needs to be the *only* substituter if you wish to benefit
-  # # from its capabilities fully. If there are other substituters in your
-  # # list, or if you don't mkForce this option, ncro will perform less
-  # # efficiently.
-  # nix.settings.substituters = lib.mkForce [ "http://localhost:${toString port}" ];
+  # Point Nix at the proxy. By default the module appends every configured
+  # upstream public_key/public_keys, plus the fallback_cache public keys when
+  # fallback is enabled, to nix.settings.trusted-public-keys; set
+  # services.ncro.addUpstreamPublicKeys = false to manage those keys yourself.
+  # NOTE: ncro needs to be the *only* substituter if you wish to benefit
+  # from its capabilities fully. If there are other substituters in your
+  # list, or if you don't mkForce this option, ncro will perform less
+  # efficiently.
+  nix.settings.substituters = [ "http://localhost:${toString port}" ];
 }
