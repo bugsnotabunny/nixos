@@ -76,6 +76,7 @@
       {
         nixosConfigurations.mainpc = machineConfiguration ./machines/mainpc.nix;
         nixosConfigurations.lenovo = machineConfiguration ./machines/lenovo.nix;
+        nixosConfigurations.asusZenbook = machineConfiguration ./machines/asusZenbook.nix;
       }
     );
 }
