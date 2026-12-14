@@ -44,6 +44,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    llm-agents = {
+      url = "github:numtide/llm-agents.nix";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
+    };
+
     flake-utils.url = "github:numtide/flake-utils";
     import-tree.url = "github:vic/import-tree";
   };
@@ -71,6 +76,7 @@
       {
         nixosConfigurations.mainpc = machineConfiguration ./machines/mainpc.nix;
         nixosConfigurations.lenovo = machineConfiguration ./machines/lenovo.nix;
+        nixosConfigurations.asusZenbook = machineConfiguration ./machines/asusZenbook.nix;
       }
     );
 }
