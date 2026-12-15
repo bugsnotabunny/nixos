@@ -16,7 +16,7 @@
   "theme": {
     "mode": "dark",
     "light": "One Light",
-    "dark": "Catppuccin Frappé",
+    "dark": "Gruvbox Dark Soft",
   },
 
   "tabs": {
@@ -53,7 +53,7 @@
   },
 
   "agent_servers": {
-    "omp": {
+    "oh-my-pi": {
       "type": "custom",
       "command": "omp",
       "args": ["acp"],
